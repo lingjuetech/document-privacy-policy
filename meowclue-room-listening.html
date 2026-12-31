@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>MeowClue | Room listening demo</title>
+<style>
+body{margin:0;background:#f2faf7;color:#173d38;font:17px/1.55 system-ui,sans-serif}
+main{max-width:860px;margin:4vh auto;padding:20px;display:grid;grid-template-columns:minmax(220px,335px) 1fr;gap:36px;align-items:center}
+video{width:100%;max-height:84vh;border-radius:18px;background:#0b1716}
+h1{font-size:2rem;line-height:1.2;margin:.4em 0}small,a{color:#09665b}li{margin:.55em 0}
+@media(max-width:650px){main{display:flex;flex-direction:column;margin:0;gap:12px}video{max-height:65vh}}
+</style>
+</head>
+<body>
+<main>
+<video controls playsinline muted preload="metadata" aria-label="Silent demonstration of room listening on Android" src="meowclue-room-listening.mp4"></video>
+<article>
+<small>Cat Translator: MeowClue · Android 0.6.2 (8)</small>
+<h1>Room listening</h1>
+<p>This silent screen recording shows how a user controls microphone access during a timed session.</p>
+<ol>
+<li>Choose a listening duration and start the session.</li>
+<li>Leave the app. The foreground service keeps listening and displays a notification.</li>
+<li>Stop listening from the notification. The microphone is released.</li>
+</ol>
+<p>Without a manual stop, listening ends when the timer expires.</p>
+<p><a href="meowclue-room-listening.mp4">Open the MP4 video</a> · <a href="pet-privacy-policy.html">Privacy policy</a></p>
+</article>
+</main>
+</body>
+</html>
